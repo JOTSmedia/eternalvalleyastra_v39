@@ -1,0 +1,74 @@
+/* Account options appear in a standalone page or the current estimate. */
+.access-page{display:grid;grid-template-columns:minmax(0,1.07fr) minmax(440px,1fr);max-width:1800px;padding:clamp(20px,3vw,54px) var(--gutter) 60px;gap:clamp(40px,7.1vw,157px);margin:auto;align-items:stretch}
+.access-photo{position:relative;min-height:590px;overflow:hidden;border-radius:4px;background:#193c33}
+.access-photo img{position:absolute;width:100%;height:100%;object-fit:cover;object-position:65% center}
+.access-copy{max-width:530px;align-self:center;padding:24px 0;width:100%}
+.access-copy h1{font-size:clamp(42px,4.2vw,72px);margin-bottom:23px}
+.account-sheet{width:min(94vw,535px)}
+.entry{color:var(--ink);display:grid;gap:16px;text-align:left}
+.entry-kicker,.entry-lead,.entry-detail p,.entry-method-label,.account-step p{margin:0}
+.entry-kicker,.entry-offline{display:flex;align-items:center;gap:9px;letter-spacing:.075em;color:#365448;font-weight:600;font-size:12px}
+.entry-lead{font-size:14px;line-height:1.65}
+.entry-note{color:#63481e;background:#f7edda;border-left:3px solid #b48643;padding:12px 16px;font-size:12px;letter-spacing:.045em;line-height:1.6}
+.entry-switch{display:flex;background:#e5eae4;border-radius:32px;padding:4px;gap:2px}
+.entry-switch button{flex:1;border-radius:24px;font-size:13px;font-weight:590;letter-spacing:.032em;line-height:1.33;padding:7px 11px;min-height:46px}
+.entry-switch button[aria-pressed=true]{background:var(--forest);color:white}
+.entry-switch button[aria-pressed=false]:hover{background:#d3dfd5}
+.entry-method-label{font-size:12px;font-weight:570;color:var(--secondary);margin-bottom:10px}
+.entry-list{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.entry-list button{border:1px solid #b3c3b9;background:#fffefb;font-size:13px;letter-spacing:.031em;font-weight:575;border-radius:10px;min-height:50px;display:flex;align-items:center;gap:12px;justify-content:flex-start;padding:8px 16px;text-align:left}
+.entry-list button:nth-child(-n+3){grid-column:1/-1}
+.entry-list button:is(:hover,:focus-visible){background:#eaf1ea;border-color:#52765f}
+.entry-list button svg:last-child{margin-left:auto}
+.entry-back,.entry-actions{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.entry-back{justify-self:start;font-size:12px;min-height:44px;padding:4px 5px;font-weight:600;letter-spacing:.03em}
+.entry-back:hover{text-decoration:underline;text-underline-offset:4px}
+.entry-detail{display:grid;gap:12px}
+.entry-detail h3{font-size:31px;line-height:1.1}
+.entry-detail p{font-size:13px;line-height:1.63}
+.entry-detail input{display:block;width:100%;min-height:48px;min-width:0;background:white;border:1px solid #7f968b;color:var(--ink);padding:10px 15px;border-radius:8px;font-size:16px}
+.entry-detail .field{min-width:0;margin:0}
+.entry-detail input[aria-invalid=true]{border-color:#983e31}
+.entry-detail .under{min-height:44px}
+.entry-actions .btn{min-height:46px;font-size:13px;padding:8px 16px}
+.entry-detail #entry-message:empty{display:none}
+.entry-detail:has([aria-invalid=true]) #entry-message{color:#8c3421}
+.entry-offline{padding-block:16px;border-block:1px solid var(--edge)}
+.account-step{display:grid;grid-template-columns:20px 1fr;align-items:start;gap:2px 11px;padding:15px 16px 4px;background:#e9efe9;border-radius:10px;line-height:1.5;color:#214539;font-size:13px}
+.account-step svg{margin-top:2px}
+.account-step p{font-size:12px;line-height:1.52;margin:4px 0 0}
+.account-step button{grid-column:2;display:flex;align-items:center;gap:6px;font-weight:660;text-decoration:underline;text-underline-offset:4px;min-height:44px;text-align:left}
+#design-account:empty{display:none}
+@media(max-width:900px){
+ .access-page{grid-template-columns:minmax(0,1fr);max-width:630px;gap:24px;padding-top:15px}
+ .access-copy{max-width:none;padding:0}
+ .access-photo{min-height:0;aspect-ratio:3.1}
+ .access-photo img{object-position:center 49%}
+}
+@media(max-width:480px){
+ .account-sheet{padding:19px}
+ .entry{gap:12px}
+ .entry-lead{font-size:13px}
+ .entry-switch button{font-size:12px;letter-spacing:.01em}
+ .entry-list button{min-height:48px;padding:8px 11px;font-size:12px;gap:7px}
+ .entry-kicker,.entry-note{font-size:11px}
+ .access-copy h1{font-size:38px;margin-bottom:18px}
+ .entry-detail h3{font-size:26px}
+ .account-step{font-size:12px;padding:13px 10px 2px;gap:4px 8px}
+}
+@media(max-width:365px){
+ .entry-list{grid-template-columns:1fr}
+ .entry-switch button{padding:6px}
+ .entry-actions{gap:5px}
+}
+
+
+@media(max-height:580px){
+ .account-sheet{padding:16px 20px;max-height:93dvh}
+ .account-sheet .sheet-title{margin-bottom:11px}
+ .entry{gap:10px}
+ .entry-lead,.entry-note{font-size:12px;line-height:1.55}
+ .entry-note{padding:8px 13px}
+ .entry-switch button{min-height:44px}
+}
+
