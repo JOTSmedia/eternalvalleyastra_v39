@@ -1,0 +1,231 @@
+/* Display case never rewrites a draft, a record or an exported file. */
+body,button,select,optgroup,option,input,textarea,dialog,input::file-selector-button,
+input::placeholder,textarea::placeholder{text-transform:uppercase}
+body{font-size:15px;letter-spacing:.016em;line-height:1.68}
+p,li,dt,dd,h1,h2,h3,.btn,.menu-item{overflow-wrap:anywhere}
+p,.note{line-height:1.7}
+h1,h2,h3{letter-spacing:-.014em;line-height:1.04}
+h1{font-size:clamp(37px,4.33vw,71px)}
+h2{font-size:clamp(30px,2.84vw,46px)}
+h3{font-size:26px}
+#mast{font-size:12px;letter-spacing:.092em;font-weight:620}
+.brand{font-size:clamp(22px,1.86vw,34px);font-weight:570;letter-spacing:.025em;gap:10px}
+#mast nav{gap:clamp(19px,2.47vw,53px)}
+#mast .brand img{width:clamp(37px,3.22vw,56px);height:auto}
+#mast :is(button,a),.btn,.text-link,.menu-item,.eyebrow,.place-choice,.watch,.modes a,.scene-name,.places-button,.plots-button,.under,.subnav a{letter-spacing:.057em}
+#mast .brand{letter-spacing:.027em}
+.btn{font-size:13px;letter-spacing:.066em}
+.welcome h1{font-size:clamp(62px,min(7.45vw,12.8vh),154px);letter-spacing:-.032em;line-height:.947;font-weight:500}
+.welcome p{max-width:485px;line-height:1.73;letter-spacing:.045em;font-weight:480;font-size:clamp(15px,1.083vw,19px)}
+.welcome .btn{font-size:13px;gap:12px}
+.watch,.scene-name{font-size:13px;font-weight:590;letter-spacing:.075em}
+.film-controls .scene-name{font-size:27px;letter-spacing:.004em}
+.eyebrow{font-size:12px;letter-spacing:.153em}
+.prose h2,.home-guide h2,.places-overview h2{font-size:clamp(33px,3.55vw,62px);line-height:1.041}
+.prose p,.intro{font-size:clamp(15px,1.185vw,19px);letter-spacing:.026em}
+.scenic-trio a span,.home-guide nav a{font-size:clamp(22px,2.06vw,35px);letter-spacing:.009em}
+.menu-list .menu-item{font-size:14px;letter-spacing:.051em}
+.sheet-title h2{font-size:31px}
+#location-title,#walk-name{font-size:clamp(31px,3.05vw,50px);letter-spacing:-.019em}
+#view-type,.location-copy span,.walk-heading span,.model-caption span{font-size:12px;letter-spacing:.078em}
+#location-actions .btn,.modes a,.places-button,.plots-button,.move-mode,.film-controls .btn,.film-link{font-size:12px;letter-spacing:.043em}
+#location-actions .btn{padding-inline:16px}
+.atlas-top .circle{margin-left:auto}
+.geo-pin{font-size:12px;letter-spacing:.025em}
+.view-focus span{font-size:12px;letter-spacing:.022em}
+#peek-details,.peek-buttons .btn{font-size:12px;letter-spacing:.018em}
+.plot-dock{max-height:calc(100dvh - var(--head) - 272px)}
+.plot-mode #location-title{font-size:clamp(25px,2.72vw,43px)}
+.product-name strong{font-size:26px;letter-spacing:-.012em}
+.earth-heading h1{font-size:clamp(39px,4.62vw,84px)}
+.studio-options h1{font-size:clamp(34px,3.73vw,62px)}
+@media(max-width:1160px){
+ #mast nav{position:static;transform:none;font-size:12px;gap:18px}
+ .tools{gap:13px}
+ #sound span{display:none}
+ #sound{width:44px}
+}
+@media(max-width:960px){
+ #mast nav{display:none}
+ .brand{font-size:24px}
+ .welcome h1{font-size:min(10.07vw,85px)}
+ .view-picker{gap:14px}
+ .scene-picks button{height:44px}
+ .watch,.scene-name{font-size:12px;gap:7px}
+}
+@media(max-width:820px){
+ .welcome h1{font-size:clamp(51px,10.24vw,80px)}
+ .welcome p{max-width:414px}
+ .scene-picks{gap:8px}
+ .scene-picks button{aspect-ratio:1.08}
+}
+@media(max-width:720px){
+ #location-title,#walk-name,.plot-mode #location-title{font-size:clamp(21px,5.93vw,30px)}
+ #location-actions .btn{font-size:12px;padding-inline:13px}
+ .modes a,.places-button,.plots-button,.move-mode{letter-spacing:.021em}
+ .welcome h1{font-size:min(12.5vw,67px)}
+ .welcome p{font-size:14px;letter-spacing:.022em;max-width:410px}
+ .welcome .btn{font-size:12px;gap:7px}
+ .scene-name{line-height:1.45}
+ .view-focus span{font-size:11px}
+ .film-controls .scene-name{font-size:22px}
+ .subnav{gap:0 17px}.subnav a{font-size:13px}
+}
+@media(max-width:540px){
+ #mast .brand,.brand{font-size:clamp(17px,4.85vw,24px);gap:8px}
+ #mast .brand img{width:clamp(27px,8.25vw,38px)}
+ .welcome h1{font-size:13.75vw;letter-spacing:-.04em}
+ .welcome p{line-height:1.65;max-width:37ch}
+ .welcome .btn{font-size:12px;padding:11px;letter-spacing:.027em}
+ .welcome .line{gap:8px}
+ .scene-name,.watch{letter-spacing:.034em}
+ .sheet-title h2{font-size:clamp(22px,6.5vw,30px)}
+ .sheet-title{gap:10px}
+ .home-guide nav a{font-size:22px}
+ .product-name strong{font-size:22px}
+ .prose h2,.home-guide h2,.places-overview h2{font-size:clamp(28px,8vw,42px)}
+ h1,.reading h1,.earth-heading h1{font-size:clamp(29px,8.24vw,42px)}
+ .reading h2{font-size:clamp(25px,7.24vw,36px)}
+ .reading .intro,.intro,.prose p{font-size:14px}
+ .endline .brand{font-size:22px}
+ .modes a,.can-walk a,.atlas-top :is(.places-button,.plots-button){padding-inline:9px;letter-spacing:.01em}
+ .daylight label span{font-size:12px}
+}
+@media(max-width:390px){
+ .welcome .btn svg{display:none}
+ .welcome .btn{padding-inline:7px}
+ .arrival .watch,.view-picker .scene-name{font-size:11px}
+ #mast .brand{letter-spacing:.012em}
+ .atlas-top :is(.places-button,.plots-button,.modes a){padding-inline:7px;font-size:11px}
+ .atlas-top{gap:4px}
+ #location-actions .btn{font-size:11px;padding-inline:10px}
+}
+@media(max-width:359px){
+ #mast .brand{font-size:16px;gap:5px}
+ .welcome p{font-size:13px}
+ .welcome .btn{font-size:11px;letter-spacing:.018em}
+ .atlas-top :is(.places-button,.plots-button,.modes a){padding-inline:5px}
+ .atlas-top .modes{padding:3px;gap:0}
+}
+@media(max-height:560px) and (orientation:landscape){
+ .welcome h1{font-size:clamp(37px,8vw,54px)}
+ .welcome p{font-size:13px;max-width:449px;margin:10px 0 13px}
+ .welcome .btn{min-height:44px;font-size:12px;padding:9px 13px}
+ #location-title,.plot-mode #location-title,#walk-name{font-size:clamp(19px,3.49vw,28px)}
+ .dock{margin-top:0}
+}
+/* One route to every water entrance, including during free travel. */
+#dive{display:inline-flex;align-items:center;justify-content:center;gap:7px;padding:8px 17px;min-height:44px;border-radius:30px;font-size:12px;font-weight:600;letter-spacing:.052em;background:#073f48ed;color:#eafffa;box-shadow:inset 0 0 0 1px #bfebe890}
+#dive svg{color:#9fe8da}
+#dive:is(:hover,:focus-visible){background:#075d67}
+.dives-sheet{max-width:min(548px,calc(100% - 20px))}
+.dives-sheet p.note{font-size:12px;letter-spacing:.05em;line-height:1.58;margin:15px 0}
+.dives-sheet p.note:last-child{margin-bottom:0}
+.dives-list{display:grid;gap:3px}
+.dive-place{width:100%;display:flex;align-items:center;gap:18px;padding:6px 13px 6px 6px;text-align:left;border-radius:11px;font-weight:630;font-size:14px;line-height:1.45;letter-spacing:.035em;min-height:57px;border:1px solid transparent}
+.dive-place small{display:block;font-weight:530;font-size:11px;color:#465f55;letter-spacing:.055em;margin-top:3px}
+.dive-place svg:last-child{margin-left:auto}
+.dive-place img{object-fit:cover;flex:none;border-radius:6px}
+.dive-place[aria-current]{border-color:#418679}
+.dive-place:hover,.dive-place:focus-visible{background:#dcebe5}
+.surface-link.btn{margin-top:13px;font-size:13px}
+@media(max-width:800px),(max-height:610px){
+ .world .atlas-top{gap:5px}
+ .world .atlas-top :is(a,.plots-button,.places-button,#dive){padding-inline:12px;font-size:12px;letter-spacing:.025em}
+ .world .atlas-top :is(a,.plots-button,.places-button) svg{display:none}
+}
+@media(max-width:540px),(max-height:610px) and (max-width:825px){
+ .world .atlas-top :is(a,.plots-button,.places-button,#dive){padding-inline:8px;font-size:11px;letter-spacing:.01em}
+ .world .atlas-top :is(.modes){padding:3px}
+ .world .atlas-top #dive svg{display:none}
+ .dive-place{font-size:13px;gap:12px;padding-inline:4px}
+ .dive-place img{width:23%;height:53px}
+}
+@media(max-width:399px){
+ .world .atlas-top{gap:3px}
+ .world .atlas-top :is(a,.plots-button,.places-button,#dive){padding-inline:6px}
+ .world .atlas-top .circle{min-height:40px;height:40px;width:36px}
+ .dive-place{font-size:12px;gap:8px}
+}
+@media(max-width:354px){
+ .world .atlas-top :is(a,.plots-button,.places-button,#dive){padding-inline:5px}
+ .world .atlas-top:has(.can-walk){left:max(8px,env(safe-area-inset-left));right:max(8px,env(safe-area-inset-right))}
+ .world .atlas-top:has(.can-walk) #how{position:static;margin-left:auto}
+ .world .atlas-top:has(.can-walk):has(#dive:not([hidden])) :is(a,.plots-button,.places-button,#dive){padding-inline:4px}
+}
+@media(max-height:610px) and (min-width:591px) and (max-width:840px){
+ .world:not(.sampling) .atlas-side{top:calc(var(--head) + 74px)}
+ .world .view-focus{padding-right:232px}
+ .world:has([data-depth]:not([hidden])) .view-focus{padding-right:325px}
+}
+@media(max-height:498px) and (max-width:590px){
+ .world .atlas-side:has([data-depth]:not([hidden])){top:calc(var(--head) + 80px)}
+ .world:has([data-depth]:not([hidden])) .view-focus{padding-top:calc(var(--head) + 112px)}
+}
+@media(max-height:610px) and (min-width:841px){
+ .world .atlas-top #how{margin-left:0}
+}
+
+#fly-pick{position:absolute;z-index:4;display:flex;align-items:center;justify-content:center;gap:8px;
+ min-height:46px;padding:9px 17px;max-width:min(320px,calc(100% - 24px));transform:translate(-50%,-50%);
+ border-radius:32px;font-size:12px;font-weight:630;letter-spacing:.038em;background:#fff0c7;color:#162e24;
+ box-shadow:0 4px 22px #081d1e57,inset 0 0 0 1px #fbffefa8;touch-action:manipulation}
+#fly-pick svg{flex:none}
+#fly-pick:hover{background:#fff9ec}
+#fly-pick[hidden],.sampling #fly-pick,.comparing #fly-pick,.touring #fly-pick{display:none}
+.geo-pin{touch-action:manipulation}
+@media(max-width:570px){#fly-pick{font-size:11px;min-height:44px;padding-inline:13px}}
+
+#layout-fly{margin:0;min-height:43px;padding:7px 14px;color:#12332e;background:#ffde9b;border:1px solid #e5ce96;letter-spacing:.045em;font-size:12px}
+#layout-fly:hover{background:#fff8df}
+#layout-fly:focus-visible{outline:3px solid white;outline-offset:2px}
+.layout-tools #layout-top{min-height:43px;font-size:12px}
+@media(max-width:550px){
+ #layout-fly{position:absolute;bottom:calc(100% + 5px);right:0;min-height:39px;padding:7px 12px;font-size:11px}
+ .layout-tools #layout-top{font-size:11px;letter-spacing:.02em}
+ .layout-tools .circle{width:42px;min-height:42px}
+ .layout-tools .circle svg{width:18px}
+}
+
+
+.peek-map>svg{touch-action:none;user-select:none}
+.peek-map :is(.reset-peek,.fly-peek,.expand-peek){position:absolute;right:0;width:40px;height:40px;min-width:40px;min-height:40px;
+ display:grid;place-items:center;border-radius:50%;color:white;background:#0b261edd}
+.peek-map .expand-peek{top:1px}
+.peek-map .reset-peek{top:calc(50% - 20px)}
+.peek-map .fly-peek{bottom:1px;color:#ffe3ae}
+.peek-map button:hover{background:#426e5e}
+.peek-map button:focus-visible{outline:2px solid #ffdc91;outline-offset:-4px;box-shadow:none}
+.inset-sheet .peek-map{min-height:134px;display:grid;align-items:center}
+.inset-sheet .peek-map button{width:44px;height:44px}
+.inset-sheet .peek-map .reset-peek{top:calc(50% - 22px)}
+
+#peek-sample:not([hidden]){display:flex;align-items:center;justify-content:center;padding-inline:6px;letter-spacing:.016em;font-size:12px;min-height:44px}
+#peek-sample svg{flex:none}
+.peek-buttons :is(.btn,#peek-details){min-height:44px}
+.peek-buttons #peek-plan:not([hidden]){display:inline-flex;align-items:center;justify-content:center}
+.peek-map svg>g:first-of-type circle{pointer-events:all}
+
+.historic>svg{touch-action:manipulation;user-select:none}
+.historic circle.selected{fill:#ffdc87;stroke:#25352f;stroke-width:1.75px;r:10px}
+.historic #chart-choice{color:#ffe1ab;font-size:13px;line-height:1.5;letter-spacing:.03em}
+.historic #chart-choice:empty{display:none}
+.plot-travel{display:grid;gap:2px;align-items:start;border-block:1px solid var(--edge);padding-block:5px}
+.plot-travel>*{display:flex;gap:10px;min-height:45px;align-items:center;text-align:left;font-size:13px;letter-spacing:.025em;line-height:1.5;color:var(--forest);font-weight:620}
+.plot-travel :is(button,a):hover{text-decoration:underline;text-underline-offset:4px}
+.plot-travel svg{flex:none}
+.plot-travel span{color:var(--secondary);font-weight:450}
+
+/* Keep the uppercase headings and action labels readable on small screens. */
+@media(max-width:420px){
+ .compose h1{font-size:clamp(34px,10.5vw,44px)}
+ .dedication-copy h1{font-size:clamp(40px,12.75vw,54px)}
+ .entry-switch [data-mode=new]{flex-grow:1.4}
+ .market .text-link,.detail-sheet .text-link{font-size:13px;letter-spacing:.024em;line-height:1.5;text-wrap:balance}
+ .plot-context .plot-map-link{text-align:left}
+ .product-detail .line:has(> #use-plan){display:grid;grid-template-columns:minmax(0,1fr);width:100%;gap:10px}
+ #use-plan{text-wrap:balance}
+}
+@media(min-width:721px) and (max-width:940px){
+ .plan-grid .text-link{font-size:13px;letter-spacing:.024em}
+}

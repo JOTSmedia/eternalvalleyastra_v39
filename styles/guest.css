@@ -1,0 +1,104 @@
+/* A private gesture at the river and on entries in the book. */
+.river-gift,.other-gifts{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(28px,6vw,104px);margin-block:clamp(36px,5.6vw,92px)}
+.river-gift{align-items:center}
+.gift-story{max-width:520px}
+.gift-story p,.other-gifts p,.guest-giving p{line-height:1.68}
+.gift-story p,.other-gifts p{color:#3a5349;margin:20px 0}
+.gift-story .note{font-size:13px;margin:14px 0;color:var(--secondary)}
+.river-meadow{position:relative;isolation:isolate;overflow:hidden;background:#253b24;aspect-ratio:1.05;max-height:630px;border-radius:5px;box-shadow:0 1px 1px #0002}
+.river-meadow img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.river-meadow .bank-ball{opacity:0}
+.river-meadow.has-ball .bank-ball{opacity:1}
+@media(prefers-reduced-motion:no-preference){.river-meadow .bank-ball{transition:opacity .33s ease-out}}
+@keyframes place-toy{0%{opacity:0;transform:translate(18%,-64%) rotate(26deg)}46%{opacity:1;transform:scale(1.035,.954) rotate(4deg)}66%{transform:translateY(-10%)}100%{transform:none}}
+.other-gifts{gap:0;align-items:start;padding-block:48px;margin-bottom:12px;border-block:1px solid var(--edge);grid-template-columns:repeat(2,minmax(0,1fr))}
+.other-gifts>div:first-child{padding-right:clamp(20px,6vw,100px)}
+.other-gifts>div:last-child{border-left:1px solid var(--edge);padding-left:clamp(20px,6vw,100px)}
+.other-gifts h2{font-size:clamp(29px,2.4vw,46px)}
+.tribute-token{display:grid;grid-template-columns:minmax(66px,18%) 1fr;gap:clamp(15px,2vw,36px);align-items:center;margin-top:42px;padding:32px 0;border-top:1px solid var(--edge)}
+.tribute-token h2{font-size:32px}
+.tribute-token .note{margin:8px 0 16px;font-size:14px}
+.tribute-token .text-link{font-size:13px}
+.tribute-token .token-illustration{filter:grayscale(1) sepia(.5);opacity:.48}
+.tribute-token.has-ball .token-illustration{opacity:1;filter:none;transform-origin:50% 92%;animation:place-toy .82s var(--ease)}
+.guest-giving{align-items:start}
+.guest-giving figure{margin-top:28px}
+.guest-giving img{aspect-ratio:1.9;object-fit:cover;width:100%;border-radius:5px}
+.guest-giving fieldset{border:0;margin:20px 0;padding:0;min-width:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.guest-giving legend{margin-bottom:12px;font-weight:550;font-size:13px;letter-spacing:.052em}
+.guest-amounts button{border:1px solid #f1d49399;color:#ffefc4;border-radius:32px;padding:8px;min-height:46px;font-weight:650}
+.guest-amounts :is(button:hover,button[aria-pressed=true]){color:var(--forest);background:var(--gold)}
+.guest-giving #guest-error:empty,.guest-giving #guest-done:empty{display:none}
+.guest-giving .calculator .note{font-size:13px}
+.guest-giving .fields{gap:16px}
+#previous-gift{border-bottom:1px solid #ffefc447;padding-bottom:10px}
+#previous-gift .note{margin-bottom:4px}
+#previous-gift .line{gap:0 20px}
+#previous-gift button{overflow-wrap:anywhere;max-width:100%;text-align:left}
+#previous-gift [data-suggested]{color:var(--gold)}
+.guest-giving #guest-done{margin-bottom:0}
+.guest-giving :is(input,select){max-width:100%;min-width:0}
+.guest-giving .giving-sum strong{overflow-wrap:anywhere}
+.guest-giving .under{font-size:13px;min-height:44px}
+.guest-giving .field{min-width:0}
+.giving .subnav a{font-size:13px}
+.giving .subnav{gap:0 clamp(14px,2vw,32px)}
+.giving .line .text-link,.guest-giving .text-link,.other-gifts .text-link,.river-gift .text-link{font-size:13px}
+.giving .calculator .field :is(input,select){background-color:var(--white);color:var(--ink)}
+@media(max-width:830px){
+ .river-gift{grid-template-columns:1fr}
+ .river-meadow{aspect-ratio:1.6;max-height:none}
+ .gift-story{max-width:640px}
+ .guest-giving figure{display:none}
+}
+@media(max-width:655px){
+ .gift-story .eyebrow{margin-bottom:13px}
+ .other-gifts{grid-template-columns:1fr;padding-block:30px;gap:26px}
+ .other-gifts>div:first-child{padding-right:0}
+ .other-gifts>div:last-child{border-left:0;border-top:1px solid var(--edge);padding:30px 0 0}
+ .guest-giving fieldset{gap:6px}
+ .guest-amounts button{padding:5px;font-size:13px}
+ .tribute-token{display:block;position:relative}
+ .tribute-token .token-illustration{float:right;width:clamp(65px,16vw,100px);margin:0 0 8px 8px}
+ .tribute-token h2{font-size:27px}
+ .tribute-token .line{gap:4px 16px}
+ .guest-giving .line{gap:8px 15px}
+ .guest-giving .btn{padding-inline:14px;font-size:12px}
+}
+@media(max-width:390px){.giving .subnav{display:grid;grid-template-columns:1fr 1fr}.giving .subnav a{font-size:12px;padding:5px 0}}
+@media print{
+ .tribute-token .line,.tribute-token:not(.has-ball){display:none}
+ .tribute-token{break-inside:avoid}
+}
+.impact{background:#153830;color:#f9f8ef;padding-block:clamp(46px,5.85vw,90px)}
+.impact .width{display:grid;grid-template-columns:1.15fr minmax(0,1fr);gap:clamp(34px,7vw,94px);align-items:center}
+.impact .eyebrow{color:var(--gold);font-size:12px;margin-bottom:17px}
+.impact p{color:#d7e4dc;font-size:15px;max-width:50ch;margin:18px 0}
+.impact h2{max-width:19ch}
+.impact .text-link{font-size:13px;text-decoration-color:#ebd28377}
+.impact .line{gap:10px 24px;margin-top:25px}
+.impact .impact-example{padding-left:clamp(34px,5vw,82px);border-left:1px solid #d4d7ad55}
+.impact-example p:first-of-type{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 16px;font-weight:600}
+.impact-example em{font:500 clamp(56px,5vw,82px)/.92 var(--serif);color:var(--white);font-variant-numeric:lining-nums;letter-spacing:-.027em}
+@media(max-width:760px){.impact .width{grid-template-columns:1fr}.impact .impact-example{padding:31px 0 0;border-left:0;border-top:1px solid #d4d7ad55}.impact .eyebrow{margin-bottom:14px}.impact .line{gap:8px 20px}}
+@media(max-width:520px){.impact .line{display:grid;justify-items:start}}
+
+.org-actions{gap:4px 24px}
+.org-actions .text-link{min-height:44px;text-align:left;white-space:normal;line-height:1.48}
+.org-actions button{color:#255b48}
+.org-confirm{margin-top:19px}
+.giving-copy .guest-interest{margin:16px 0 0;padding:6px 0 6px 13px;border-left:3px solid #55826c;color:var(--forest);font-size:14px;line-height:1.62;font-weight:620;overflow-wrap:anywhere}
+@media(max-width:570px){
+ .org-actions{gap:4px;align-items:stretch;flex-direction:column}
+ .org-actions .text-link{align-self:flex-start;font-size:12px}
+}
+
+/* From the river to one entry in the book. */
+.bookshelf .ball-guide{max-width:70ch;margin-block:15px 23px}
+.bookshelf .ball-guide p{margin:0 0 6px;color:var(--secondary)}
+.tribute-token>div{min-width:0}
+.tribute-token #ball-context{margin-bottom:5px}
+.tribute-token .ball-return{margin-top:8px;gap:2px 20px}
+.tribute-token .ball-return a{max-width:100%;line-height:1.5}
+.tribute .take-estimate,.saved-design .take-estimate{margin-bottom:12px}
+@media print{.tribute .take-estimate,.tribute-token #ball-context{display:none}}
